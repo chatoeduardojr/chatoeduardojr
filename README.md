@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi, I'm Eduardo Chato Jr 👋
 
-<!--
-**chatoeduardojr/chatoeduardojr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+🎓 Computer Science Graduate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 IT Specialist transitioning into Software Development
+
+I enjoy solving technical problems and building software solutions. My background in IT support strengthened my troubleshooting skills, and I'm now focusing on Python, software testing, automation, and AI.
+
+---
+
+## Skills
+
+- Python
+- SQL
+- HTML
+- CSS
+- JavaScript
+- TensorFlow
+- Keras
+- YOLOv3
+- WordPress
+- Windows Troubleshooting
+
+---
+
+## Currently Learning
+
+- Playwright
+- Git & GitHub
+- API Testing
+- Test Automation
+
+---
+
+## Projects
+
+- ♻️ BottleBot AI
+- 🐍 Python Practice
+- 🤖 Playwright Automation
+- 🧮 Calculator App
+
+---
+
+## Contact : 09666252872
+
+📧 Email: chatoeduardojr@gmail.com
